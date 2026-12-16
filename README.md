@@ -71,7 +71,7 @@
 ## 関連リンク
 
 - 前作：[ピアノのゆびたいそう](https://fmrnzz6414.github.io/yubi-taiso/)
-- 作品一覧（Notion）：準備中
+- 作品一覧（Notion）：https://unmarred-tailor-a76.notion.site/41e82b7a5046815d92c5caa2932b3dae
 - 高機能版（本物の鍵盤で判定）：準備中
 
 ## 利用条件
